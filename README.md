@@ -60,7 +60,7 @@ CHAT_WITH_RAG_PDF/
 ### 1. Clone Repository
 
 
-git clone https://github.com/yourusername/chat-with-rag-pdf.git
+git clone https://github.com/vaibhav07772/chat-with-rag-pdf.git
 
 cd chat-with-rag-pdf
 
